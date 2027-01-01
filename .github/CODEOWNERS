@@ -1,0 +1,6 @@
+# Default owners for every path
+* @zodilib @abhinavasr
+
+# Protect the owners file itself
+/.github/CODEOWNERS @zodilib @abhinavasr
+/.github/ @zodilib @abhinavasr
